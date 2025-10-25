@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "pistol1",
+      "description": "Glock 19 Gen 5",
+      "imageUrl": "https://images.unsplash.com/photo-1700774606158-a4fa926f0bee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoYW5kZ3VuJTIwcGlzdG9sfGVufDB8fHx8MTc2MTM1Nzg0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "handgun pistol"
+    },
+    {
+      "id": "rifle1",
+      "description": "AR-15 Rifle",
+      "imageUrl": "https://images.unsplash.com/photo-1584971390889-3aff7603e088?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhc3NhdWx0JTIwcmlmbGV8ZW58MHx8fHwxNzYxMzA3MDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "assault rifle"
+    },
+    {
+      "id": "shotgun1",
+      "description": "Remington 870 Shotgun",
+      "imageUrl": "https://images.unsplash.com/photo-1679434049410-c8caf81c37c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2hvdGd1biUyMGh1bnRpbmd8ZW58MHx8fHwxNzYxMzgyMDY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shotgun hunting"
+    },
+    {
+      "id": "pistol2",
+      "description": "SIG Sauer P320",
+      "imageUrl": "https://images.unsplash.com/photo-1728352064725-1e4875c6c402?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwaXN0b2wlMjBoYW5kZ3VufGVufDB8fHx8MTc2MTM4MjA2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pistol handgun"
+    },
+    {
+      "id": "rifle2",
+      "description": "AK-47 Rifle",
+      "imageUrl": "https://images.unsplash.com/photo-1568651123200-f461f7588f1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhay00NyUyMHJpZmxlfGVufDB8fHx8MTc2MTM4MjA2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ak-47 rifle"
+    },
+    {
+      "id": "shotgun2",
+      "description": "Mossberg 500",
+      "imageUrl": "https://images.unsplash.com/photo-1650763346044-650eaf6edbb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzaG90Z3VuJTIwc2VjdXJpdHl8ZW58MHx8fHwxNzYxMzgyMDY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shotgun security"
+    },
+    {
+      "id": "market_pistol",
+      "description": "Used Glock 17 for sale",
+      "imageUrl": "https://images.unsplash.com/photo-1650763346044-650eaf6edbb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwaXN0b2wlMjBzYWxlfGVufDB8fHx8MTc2MTM4MjA2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pistol sale"
+    },
+    {
+      "id": "market_rifle",
+      "description": "Custom built AR-15 for trade",
+      "imageUrl": "https://images.unsplash.com/photo-1705499633967-bdaa1b2414af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cmlmbGUlMjBwYXJ0c3xlbnwwfHx8fDE3NjEzODIwNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rifle parts"
+    },
+    {
+      "id": "market_shotgun_ammo",
+      "description": "Bulk 12-gauge shotgun shells",
+      "imageUrl": "https://images.unsplash.com/photo-1641317113956-b41be8f0e16a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbW11bml0aW9uJTIwc2hlbGxzfGVufDB8fHx8MTc2MTM4MjA2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ammunition shells"
+    },
+    {
+      "id": "market_optic",
+      "description": "Red dot sight, barely used",
+      "imageUrl": "https://images.unsplash.com/photo-1566566708222-ae55310de39b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzY29wZSUyMHNpZ2h0fGVufDB8fHx8MTc2MTM4MjA2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scope sight"
+    }
+  ]
 }
